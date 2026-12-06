@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ShotButton</string>
+    <string name="service_label">ShotButton</string>
+    <string name="service_description">画面上のボタンをタップするだけでスクリーンショットを撮影します。</string>
+</resources>
